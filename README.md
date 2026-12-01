@@ -24,6 +24,8 @@ To run this code, it is necessary to install David Zywina's OpenImage repository
 - TwoAdicImages contains data to produce a list of all 2-adic images of ellipitc curves E/Q containing -I.
 
 - Files beginning with Section contain computations to verify claims of rational points in the named section.
+
+- generators.json contains a list of all modular curve labels appearing in the paper and their generators at the level of the group group.
   
 
 # Version notes and Contact
