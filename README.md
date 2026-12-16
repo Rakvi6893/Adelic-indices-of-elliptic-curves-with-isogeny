@@ -25,7 +25,7 @@ To run this code, it is necessary to install David Zywina's OpenImage repository
 
 - Files beginning with Section contain computations to verify claims of rational points in the named section.
 
-- generators.json contains a list of all modular curve labels appearing in the paper and their generators at the level of the group group.
+- RelevantModCrvs.m contains a list of all modular curve labels appearing in the paper and their generators at the level of the group.
   
 
 # Version notes and Contact
