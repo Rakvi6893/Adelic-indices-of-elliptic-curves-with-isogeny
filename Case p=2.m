@@ -38,7 +38,7 @@ IdentifyProds(Keys(ProdsWithPossiblyBadIdxSub));
 ProdsWithBadIdxSub := CheckIfThereIsAFiberProdOfBadIdx(ProdsWithPossiblyBadIdxSub, Idx2);
 
 // Dealing with ProdsWithBadIdxSub
-Flg := false;
+Flg := true;
 for prodlbl in Keys(ProdsWithBadIdxSub) do
     if prodlbl eq <"8.12.0.w.1", "3.3.0.a.1"> then
         Flg := true;
