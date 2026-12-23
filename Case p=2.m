@@ -270,7 +270,7 @@ Identified curve  1  :  48.144.7.kt.1
 
 */
 
-===================================================
+// ===================================================
 /* For level 24 groups we consider all the subgroups with "bad indices"
 <"8.12.0.w.1","3.3.0.a.1">
 Identified curve  1  :  24.144.9.ejb.1
