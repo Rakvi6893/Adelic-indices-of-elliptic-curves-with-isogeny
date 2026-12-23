@@ -72,6 +72,15 @@ function ConstructLattice(H0, K, L2, L3 : IncludeRoot := true)
     S := {};
     
     if IncludeRoot then
+        // Verify the maximal subgroup chains used in Section 7.1.
+        for t in [<8,L2>, <9,L3>] do
+            n, L := Explode(t);
+            Gps := [GL2Lift(B[5],n) : B in L];
+            M := &cat[[H`subgroup : H in MaximalSubgroups(A)]
+                      : A in Append(Gps,Gl(n))];
+            assert forall{B : B in Gps | exists{A : A in M | IsConjugate(Gl(n),A,B)}};
+        end for;
+        
         X := CreateModularCurveRec(#BaseRing(K), [ Eltseq(Transpose(g)) : g in Generators(K)]);
         Include(~S, <GL(2,Integers(6)), X`genus, GenusOneRank(X)> );
     end if;
