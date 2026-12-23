@@ -50,6 +50,10 @@ end for;
 25.60.0.a.1 Commutator index: 600
 25.60.0.a.1 is a subgroup of X0(5).
 25.60.0.a.1 is a subgroup of X0(25).
+
+25.60.0.a.2 Commutator index: 600
+55 25.60.0.a.2 is a subgroup of X0(5).
+56 25.60.0.a.2 is a subgroup of X0(25).
 */
 
 
