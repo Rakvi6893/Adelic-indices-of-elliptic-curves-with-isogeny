@@ -317,17 +317,12 @@ E:=EllipticCurve(f);
 Rank(E); //0
 TorsionSubgroup(E);//2 points
 
-// 48.144.3.z.2 covers 24.36.1.gq.1
+// 48.144.3.z.2 and 48.144.3.z.1 cover 24.36.1.gq.1
 f:=x^3 + 36*x;
 E:=EllipticCurve(f);
 Rank(E); //0
 TorsionSubgroup(E);//2 points
 
-// 48.144.3.z.1 covers 24.36.1.gn.1
-f:=x^3 +x;
-E:=EllipticCurve(f);
-Rank(E); //0
-TorsionSubgroup(E);//2 points
 
 // 48.144.5.gj.1, 48.144.5.ge.1, and 48.144.5.gf.1 all cover 24.36.1.ge.1
 f:=x^3 - x^2 + x;
